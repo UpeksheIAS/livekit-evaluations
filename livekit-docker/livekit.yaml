@@ -1,0 +1,19 @@
+port: 7880
+
+redis:
+  address: redis:6379
+
+rtc:
+  tcp_port: 7881
+  udp_port: 7882
+  node_ip: <local-ip>
+  use_external_ip: false
+
+keys:
+ <apikey> : <secret>
+
+logging:
+  level: debug
+
+room:
+  auto_create: false

@@ -1,0 +1,14 @@
+
+api_key: <apikey>
+api_secret: <secret>
+# Docker's internal service address
+ws_url: ws://livekit:7880
+insecure: true
+
+redis:
+  address: redis:6379
+
+file_output_directory: /out
+
+logging:
+  level: debug
